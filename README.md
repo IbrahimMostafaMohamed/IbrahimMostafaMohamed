@@ -11,5 +11,5 @@
 
 <img align="right" src="https://c.tenor.com/_DOBjnGspYAAAAAM/code-coding.gif" width="200" alt="Coding GIF"/>
 
-I am a Software Engineer skilled in C#, Database, LINQ, MVC, API and more. <br/>
+I am a Software Engineer skilled in C#, Database, LINQ, MVC, API, Angular and more. <br/>
 I have worked on projects that served thousands of users, built scalable applications, and continuously strive to improve my skills and contribute to impactful teams.
